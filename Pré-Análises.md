@@ -1,0 +1,1 @@
+Esse espaço guarda as pré-análises de cada portal
