@@ -22,11 +22,11 @@
 - [x] Possui paginação
 
 ##### Filtros de pesquisa
-- [ ] Cidade
-- [ ] Tipo do imóvel
-- [ ] Preço máximo
-- [ ] Preço mínimo
-- [ ] Número de quartos
+- [x] Cidade
+- [x] Tipo do imóvel
+- [x] Preço máximo
+- [x] Preço mínimo
+- [x] Número de quartos
 
 ###### Observações:
 
